@@ -303,7 +303,11 @@
     "score": 1.9,
     "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
     "at": "2026-12-16T21:38:12.937878+00:00",
-    "notified": true
+    "notified": true,
+    "commission": 5.0,
+    "commission_dev": "DanielOhana8",
+    "commission_status": "due",
+    "commission_due_at": "2026-12-16T22:37:02Z"
   },
   "6360517571": {
     "board": 35,
