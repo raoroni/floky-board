@@ -13,4 +13,16 @@ def test_parse_go_coverage(tmp_path):
     assert coverage == 50.0
 
 def test_empty_coverage():
+    # The function returns 0.0 for non-existent files
     assert parse_go_coverage("non_existent.out") == 0.0
+
+def test_zero_division():
+    # Test case where total_stmts is 0 to ensure no ZeroDivisionError
+    import tempfile
+    with tempfile.NamedTemporaryFile(mode='w', delete=False) as tmp:
+        tmp.write("mode: set\n")
+        tmp_path = tmp.name
+    try:
+        assert parse_go_coverage(tmp_path) == 0.0
+    finally:
+        os.remove(tmp_path)
