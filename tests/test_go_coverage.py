@@ -19,10 +19,11 @@ def test_empty_coverage():
 def test_zero_division():
     # Test case where total_stmts is 0 to ensure no ZeroDivisionError
     import tempfile
-    with tempfile.NamedTemporaryFile(mode='w', delete=False) as tmp:
-        tmp.write("mode: set\n")
-        tmp_path = tmp.name
+    tmp = tempfile.NamedTemporaryFile(mode='w', delete=False)
+    tmp.write("mode: set\n")
+    tmp.close()
     try:
-        assert parse_go_coverage(tmp_path) == 0.0
+        assert parse_go_coverage(tmp.name) == 0.0
     finally:
-        os.remove(tmp_path)
+        if os.path.exists(tmp.name):
+            os.remove(tmp.name)
