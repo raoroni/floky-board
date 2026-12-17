@@ -512,7 +512,11 @@
     "score": 108.9,
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500",
     "at": "2026-12-17T09:20:37.021474+00:00",
-    "notified": true
+    "notified": true,
+    "commission": 5.0,
+    "commission_dev": "misticinterstelar",
+    "commission_status": "due",
+    "commission_due_at": "2026-12-17T12:49:23Z"
   },
   "7074084941": {
     "board": 57,
