@@ -294,7 +294,11 @@
     "score": 1000.0,
     "url": "https://github.com/tenstorrent/tt-metal/issues/69121",
     "at": "2026-12-16T21:38:10.596274+00:00",
-    "notified": true
+    "notified": true,
+    "commission": 500.0,
+    "commission_dev": "dwivedysamarth-hue",
+    "commission_status": "due",
+    "commission_due_at": "2026-12-17T04:09:26Z"
   },
   "6582907831": {
     "board": 34,
