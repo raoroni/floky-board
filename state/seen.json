@@ -339,7 +339,11 @@
     "score": 10885.4,
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4482",
     "at": "2026-12-16T22:45:09.990829+00:00",
-    "notified": true
+    "notified": true,
+    "commission": 500.0,
+    "commission_dev": "dwivedysamarth-hue",
+    "commission_status": "due",
+    "commission_due_at": "2026-12-17T04:08:16Z"
   },
   "7064736308": {
     "board": 39,
