@@ -476,7 +476,11 @@
     "score": 10885.4,
     "url": "https://github.com/digitopia376-sketch/bounty-board/issues/69",
     "at": "2026-12-17T07:03:29.089198+00:00",
-    "notified": true
+    "notified": true,
+    "solved": true,
+    "paid": false,
+    "paid_evidence": null,
+    "solved_at": "2026-12-17T13:26:57.256001+00:00"
   },
   "7072768161": {
     "board": 53,
@@ -494,7 +498,11 @@
     "score": 936.1,
     "url": "https://github.com/digitopia376-sketch/bounty-board/issues/71",
     "at": "2026-12-17T08:49:39.976893+00:00",
-    "notified": true
+    "notified": true,
+    "solved": true,
+    "paid": false,
+    "paid_evidence": null,
+    "solved_at": "2026-12-17T13:26:51.994953+00:00"
   },
   "7074085695": {
     "board": 55,
